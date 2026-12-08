@@ -1,0 +1,2 @@
+condition,total_samples,detected_anomalies,mean_internet_rtt,mean_gateway_rtt,anomaly_rate_percent
+normal,296,15,35.87162162162162,8.986486486486486,5.0675675675675675

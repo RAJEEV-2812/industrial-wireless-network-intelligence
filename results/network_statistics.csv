@@ -1,0 +1,2 @@
+total_samples,mean_rtt_ms,median_rtt_ms,minimum_rtt_ms,maximum_rtt_ms,standard_deviation_ms,p95_rtt_ms,p99_rtt_ms,estimated_packet_loss_percent,mean_rtt_variation_ms
+60,35.333333333333336,33.5,19.0,108.0,14.076867268337635,55.099999999999994,93.24999999999991,0.0,9.847457627118644
