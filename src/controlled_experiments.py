@@ -1,4 +1,5 @@
 
+import platform
 import subprocess
 import re
 import time
@@ -69,17 +70,26 @@ OUTPUT_FILE = OUTPUT_DIR / (
 # 3. MEASURE NETWORK RTT
 # ==========================================
 
+def ping_command(target):
+    system = platform.system()
+    if system == "Windows":
+        return ["ping", "-n", "1", "-w", "1000", target]
+    if system == "Darwin":  # macOS: -W is in milliseconds
+        return ["ping", "-c", "1", "-W", "1000", target]
+    return ["ping", "-c", "1", "-W", "1", target]  # Linux: -W is in seconds
+
+
 def measure_latency(target):
 
     result = subprocess.run(
-        ["ping", "-n", "1", "-w", "1000", target],
+        ping_command(target),
         capture_output=True,
         text=True,
         errors="replace"
     )
 
     match = re.search(
-        r"(?:time|zeit)\s*([=<])\s*(\d+)\s*ms",
+        r"(?:time|zeit)\s*([=<])\s*(\d+(?:\.\d+)?)\s*ms",
         result.stdout,
         re.IGNORECASE
     )

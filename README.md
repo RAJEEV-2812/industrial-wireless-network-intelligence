@@ -87,7 +87,6 @@ See the [complete system architecture](research/architecture.md).
     │   ├── raw/
     │   └── processed/
     ├── models/
-    ├── notebooks/
     ├── research/
     │   ├── architecture.md
     │   └── research_report.md
@@ -101,7 +100,6 @@ See the [complete system architecture](research/architecture.md).
     │   ├── model_evaluation.py
     │   ├── lstm_prediction.py
     │   └── autoencoder_detection.py
-    ├── tests/
     ├── requirements.txt
     ├── .gitignore
     └── README.md
@@ -117,6 +115,10 @@ Create a virtual environment:
 Activate the environment on Windows:
 
     .\.venv\Scripts\Activate.ps1
+
+Activate the environment on macOS / Linux:
+
+    source .venv/bin/activate
 
 Install dependencies:
 
