@@ -184,6 +184,6 @@ This project is a preliminary research prototype.
 
 ## Author
 
-MSc Data Science | BEng Mechanical Engineering
+MSc Data Science | B.Tech Mechanical Engineering
 
 Research interests: Industrial Wireless Communication, Network Engineering, Embedded Systems, Machine Learning and Deep Learning.
